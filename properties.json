@@ -77,7 +77,17 @@
     "status": "미확인",
     "parking": "미확인",
     "note": "",
-    "bus": "미확인"
+    "bus": "미확인",
+    "management": {
+      "min": 9,
+      "max": 9,
+      "basis": "동일 보증금·월세 5평 매물",
+      "sources": [
+        "https://realty.daangn.com/articles/4995930"
+      ],
+      "checked": "2026-12-07",
+      "estimated": false
+    }
   },
   {
     "id": 4,
@@ -265,8 +275,8 @@
     "deposit": 10000,
     "rent": 80,
     "area": null,
-    "lo": 113.54,
-    "hi": null,
+    "lo": 128.54,
+    "hi": 128.54,
     "structure": "미확인",
     "address": "강서구 공항대로81길 35",
     "coord": [
@@ -277,7 +287,17 @@
     "status": "미확인",
     "parking": "미확인",
     "note": "",
-    "bus": "미확인"
+    "bus": "미확인",
+    "management": {
+      "min": 15,
+      "max": 15,
+      "basis": "동일 건물 9평 매물",
+      "sources": [
+        "https://realty.daangn.com/articles/4895984"
+      ],
+      "checked": "2026-12-07",
+      "estimated": true
+    }
   },
   {
     "id": 14,
@@ -305,7 +325,7 @@
     "deposit": 13000,
     "rent": 0,
     "area": null,
-    "lo": 0,
+    "lo": null,
     "hi": null,
     "structure": "복층 사례",
     "address": "강서구 양천로 564",
@@ -317,7 +337,17 @@
     "status": "청년대출 불가",
     "parking": "미확인",
     "note": "청년대출 불가",
-    "bus": "미확인"
+    "bus": "미확인",
+    "management": {
+      "min": 7,
+      "max": 7,
+      "basis": "동일 건물 9평 매물",
+      "sources": [
+        "https://realty.daangn.com/articles/4997721"
+      ],
+      "checked": "2026-12-07",
+      "estimated": true
+    }
   },
   {
     "id": 16,
@@ -707,16 +737,26 @@
     "deposit": 10000,
     "rent": 50,
     "area": 5.25,
-    "lo": 83.5417,
-    "hi": null,
+    "lo": 93.5417,
+    "hi": 93.5417,
     "structure": "복층",
     "address": "영등포동7가 104-5 (검증 필요)",
     "coord": null,
     "extra": 0,
     "status": "미확인",
     "parking": "미확인",
-    "note": "2월19일 입주, 관리비 미확인, 버팀목 가능 광고",
-    "bus": "미확인"
+    "note": "2월19일 입주, 버팀목 가능 광고",
+    "bus": "미확인",
+    "management": {
+      "min": 10,
+      "max": 10,
+      "basis": "동일 보증금·월세 및 5평 매물",
+      "sources": [
+        "https://realty.daangn.com/articles/5138733"
+      ],
+      "checked": "2026-12-07",
+      "estimated": false
+    }
   },
   {
     "id": 37,
@@ -764,8 +804,8 @@
     "deposit": 3500,
     "rent": 50,
     "area": 5.49,
-    "lo": 58.625,
-    "hi": null,
+    "lo": 66.625,
+    "hi": 67.625,
     "structure": "미확인",
     "address": "양평동2가 22-1",
     "coord": [
@@ -775,8 +815,19 @@
     "extra": 0,
     "status": "미확인",
     "parking": "미확인",
-    "note": "관리비 미확인",
-    "bus": "미확인"
+    "note": "",
+    "bus": "미확인",
+    "management": {
+      "min": 8,
+      "max": 9,
+      "basis": "동일 건물 실거주 후기 및 5평 매물",
+      "sources": [
+        "https://realty.daangn.com/articles/4995930",
+        "https://cdn.zippoom.com/리뷰/서울-영등포구-양평동2가-스카이시티/holb0r"
+      ],
+      "checked": "2026-12-07",
+      "estimated": true
+    }
   },
   {
     "id": 40,
@@ -784,8 +835,8 @@
     "deposit": 14500,
     "rent": 0,
     "area": 5,
-    "lo": 50.025,
-    "hi": null,
+    "lo": 62.025,
+    "hi": 62.025,
     "structure": "복층",
     "address": "고양시 덕양구 으뜸로 110",
     "coord": [
@@ -795,8 +846,18 @@
     "extra": 200,
     "status": "미확인",
     "parking": "미확인",
-    "note": "관리비 미확인",
-    "bus": "미확인"
+    "note": "",
+    "bus": "미확인",
+    "management": {
+      "min": 12,
+      "max": 12,
+      "basis": "동일 건물 다른 호실 단층 매물",
+      "sources": [
+        "https://m.neonet.co.kr/novo-mobile/view/offerings/OfferingsDetail.neo?is_premium=&offer_gbn=M&offerings_cd=146182986&offerings_gbn=OP&page=1&region_cd=4128113100"
+      ],
+      "checked": "2026-12-07",
+      "estimated": true
+    }
   },
   {
     "id": 41,
@@ -804,8 +865,8 @@
     "deposit": 2000,
     "rent": 70,
     "area": null,
-    "lo": 72.875,
-    "hi": null,
+    "lo": 82.875,
+    "hi": 82.875,
     "structure": "미확인",
     "address": "가산동",
     "coord": [
@@ -815,8 +876,18 @@
     "extra": 0,
     "status": "미확인",
     "parking": "미확인",
-    "note": "관리비 미확인",
-    "bus": "미확인"
+    "note": "",
+    "bus": "미확인",
+    "management": {
+      "min": 10,
+      "max": 10,
+      "basis": "동일 단지 6평 매물, 동 미확인",
+      "sources": [
+        "https://realty.daangn.com/articles/5107118"
+      ],
+      "checked": "2026-12-07",
+      "estimated": true
+    }
   },
   {
     "id": 42,
@@ -824,8 +895,8 @@
     "deposit": 500,
     "rent": 68,
     "area": null,
-    "lo": 68,
-    "hi": null,
+    "lo": 78,
+    "hi": 78,
     "structure": "복층",
     "address": "가산동",
     "coord": [
@@ -835,8 +906,18 @@
     "extra": 0,
     "status": "미확인",
     "parking": "미확인",
-    "note": "관리비 미확인",
-    "bus": "미확인"
+    "note": "",
+    "bus": "미확인",
+    "management": {
+      "min": 10,
+      "max": 10,
+      "basis": "동일 단지 6평 매물, 동 미확인",
+      "sources": [
+        "https://realty.daangn.com/articles/5107118"
+      ],
+      "checked": "2026-12-07",
+      "estimated": true
+    }
   },
   {
     "id": 43,
@@ -856,7 +937,16 @@
     "status": "대출 및 호실 용도 확인 필요",
     "parking": "건물 26대 자료 있음, 방식 미확인",
     "note": "관리비 10만. 일부 호실 근린생활시설. 실제 호실 면적·용도 확인 필요. 피터팬 https://peterpanz.onelink.me/qXuG/v0es07wa / 네이버지도 https://naver.me/xUZRo19O",
-    "bus": "미확인"
+    "bus": "미확인",
+    "management": {
+      "min": 10,
+      "max": 10,
+      "basis": "기존 등록 매물",
+      "sources": [
+        "https://peterpanz.onelink.me/qXuG/v0es07wa"
+      ],
+      "estimated": false
+    }
   },
   {
     "id": 44,
@@ -873,7 +963,16 @@
     "status": "대출 승인 확인 필요",
     "parking": "총 4~6대 자료 상이",
     "note": "관리비 9만원. 자기자금 1250만원, 금리 4.5% 가정. 피터팬 https://peterpanz.onelink.me/qXuG/7yer3h2n",
-    "bus": "미확인"
+    "bus": "미확인",
+    "management": {
+      "min": 9,
+      "max": 9,
+      "basis": "기존 등록 매물",
+      "sources": [
+        "https://peterpanz.onelink.me/qXuG/7yer3h2n"
+      ],
+      "estimated": false
+    }
   },
   {
     "id": 45,
@@ -893,7 +992,16 @@
     "status": "대출 승인 확인 필요",
     "parking": "기계식 12대 / 자주식 1대",
     "note": "관리비 8만원. 자기자금 1250만원, 금리 4.5% 가정. 피터팬 https://peterpanz.onelink.me/qXuG/bpo5wj0y 건물 관리·벌레·층간소음 관련 후기 있음.",
-    "bus": "미확인"
+    "bus": "미확인",
+    "management": {
+      "min": 8,
+      "max": 8,
+      "basis": "기존 등록 매물",
+      "sources": [
+        "https://peterpanz.onelink.me/qXuG/bpo5wj0y"
+      ],
+      "estimated": false
+    }
   },
   {
     "id": 46,
@@ -910,6 +1018,15 @@
     "status": "대출 승인 확인 필요",
     "parking": "총 21대, 방식 미확인",
     "note": "관리비 8만원. 자기자금 1250만원, 금리 4.5% 가정. 피터팬 https://peterpanz.onelink.me/qXuG/qx2npmsw 2026년 5월 준공, 도로명 까치산로 76.",
-    "bus": "미확인"
+    "bus": "미확인",
+    "management": {
+      "min": 8,
+      "max": 8,
+      "basis": "기존 등록 매물",
+      "sources": [
+        "https://peterpanz.onelink.me/qXuG/qx2npmsw"
+      ],
+      "estimated": false
+    }
   }
 ]
